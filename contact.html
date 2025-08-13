@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Contact – MediWallet</title>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+  
+<header class="navbar">
+  <div class="container nav-inner">
+    <div class="brand">
+      <div class="account" id="accountBtn"><img src="assets/img/profile.svg" alt="account"/></div>
+      <span>MediWallet</span>
+    </div>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" data-page="index.html" class="">Home</a>
+        <a href="about.html" data-page="about.html" class="">About</a>
+        <a href="learn.html" data-page="learn.html" class="">Learn More</a>
+        <a href="get-in-touch.html" data-page="get-in-touch.html" class="">Get in Touch</a>
+        <a href="gallery.html" data-page="gallery.html" class="">Gallery / Store</a>
+        <a href="contact.html" data-page="contact.html" class="active">Contact</a>
+        <a href="chatbot.html" data-page="chatbot.html" class="">Chatbot</a>
+    </nav>
+    <div class="burger" id="burger" aria-label="Open menu" role="button" tabindex="0">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="container profile-pop" id="profilePop">
+    <div class="glass inner">
+      <img src="assets/img/profile.svg" alt="Profile"/>
+      <div>
+        <div><strong>Guest User</strong></div>
+        <div class="small">Tap anywhere outside to close.</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <main class="container section">
+    <div class="glass card">
+      <h2>Contact / Register</h2>
+      <form class="form" onsubmit="event.preventDefault(); alert('Thanks for registering! (Demo)')">
+        <input type="text" placeholder="Name" required/>
+        <input type="text" placeholder="Reason" required/>
+        <input type="tel" placeholder="Phone Number" required/>
+        <input type="number" placeholder="Age" min="1" max="120"/>
+        <input type="text" placeholder="Weight (kg)"/>
+        <input type="text" placeholder="Height (cm)"/>
+        <select>
+          <option value="" disabled selected>Gender</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+          <option>Prefer not to say</option>
+        </select>
+        <button class="btn primary" type="submit">Register Now</button>
+      </form>
+    </div>
+  </main>
+  
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <strong>MediWallet</strong>
+      <span class="small">Premium medical emergency companion.</span>
+    </div>
+    <div class="small">© <span id="year"></span> MediWallet · Thank You</div>
+    <div class="footer-icons">
+      <img src="assets/icons/whatsapp.svg" alt="WhatsApp" title="WhatsApp"/>
+      <img src="assets/icons/instagram.svg" alt="Instagram" title="Instagram"/>
+    </div>
+  </div>
+</footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

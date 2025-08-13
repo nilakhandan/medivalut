@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>MediWallet – Home</title>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+  
+<header class="navbar">
+  <div class="container nav-inner">
+    <div class="brand">
+      <div class="account" id="accountBtn"><img src="assets/img/profile.svg" alt="account"/></div>
+      <span>MediWallet</span>
+    </div>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" data-page="index.html" class="active">Home</a>
+        <a href="about.html" data-page="about.html" class="">About</a>
+        <a href="learn.html" data-page="learn.html" class="">Learn More</a>
+        <a href="get-in-touch.html" data-page="get-in-touch.html" class="">Get in Touch</a>
+        <a href="gallery.html" data-page="gallery.html" class="">Gallery / Store</a>
+        <a href="contact.html" data-page="contact.html" class="">Contact</a>
+        <a href="chatbot.html" data-page="chatbot.html" class="">Chatbot</a>
+    </nav>
+    <div class="burger" id="burger" aria-label="Open menu" role="button" tabindex="0">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="container profile-pop" id="profilePop">
+    <div class="glass inner">
+      <img src="assets/img/profile.svg" alt="Profile"/>
+      <div>
+        <div><strong>Guest User</strong></div>
+        <div class="small">Tap anywhere outside to close.</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <main>
+    <section class="hero container">
+      <h1>MediWallet – This is Your Medical Emergency</h1>
+      <p>Your premium, always-ready, glassy companion for health data, alerts, and peace of mind.</p>
+      <div class="hero-actions">
+        <a href="learn.html" class="btn primary">Learn More</a>
+        <a href="get-in-touch.html" class="btn secondary">Get in Touch</a>
+      </div>
+    </section>
+
+    <section class="section container grid cols-3">
+      <div class="card glass">
+        <img src="assets/img/medical1.svg" alt="Medical image 1"/>
+        <div class="caption">Track essentials at a glance.</div>
+      </div>
+      <div class="card glass">
+        <img src="assets/img/medical2.svg" alt="Medical image 2"/>
+        <div class="caption">Your health, safely in your pocket.</div>
+      </div>
+      <div class="card glass">
+        <img src="assets/img/medical1.svg" alt="Medical image 3"/>
+        <div class="caption">Emergency-ready profile & QR.</div>
+      </div>
+    </section>
+  </main>
+  
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <strong>MediWallet</strong>
+      <span class="small">Premium medical emergency companion.</span>
+    </div>
+    <div class="small">© <span id="year"></span> MediWallet · Thank You</div>
+    <div class="footer-icons">
+      <img src="assets/icons/whatsapp.svg" alt="WhatsApp" title="WhatsApp"/>
+      <img src="assets/icons/instagram.svg" alt="Instagram" title="Instagram"/>
+    </div>
+  </div>
+</footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="bg2" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff1f2"/>
+      <stop offset="1" stop-color="#ecfeff"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg2)"/>
+  <g fill="none" stroke="#94a3b8" stroke-width="10" opacity="0.7">
+    <path d="M120 120 Q200 200 120 280 Q40 200 120 120Z"/>
+    <path d="M500 200 h200 v200 h-200z"/>
+    <path d="M900 150 a80 80 0 1 0 1 0z"/>
+  </g>
+  <text x="60" y="640" fill="#334155" font-size="44" font-family="Arial">Healthcare Devices & UI Mock</text>
+</svg>
